@@ -1,0 +1,8 @@
+broche 1: datasheet GND    KiCad GND     LTspice GND   OK
+broche 2: datasheet TRIG   KiCad TRIG    LTspice TRIG  OK
+broche 3: datasheet OUT    KiCad OUT     LTspice OUT   OK
+broche 4: datasheet RESET  KiCad ~{RST}  LTspice RST   OK
+broche 5: datasheet CONT   KiCad CONT    LTspice CV    OK
+broche 6: datasheet THRES  KiCad THRES   LTspice THRS  OK
+broche 7: datasheet DISCH  KiCad DISCH   LTspice DIS   OK
+broche 8: datasheet VCC    KiCad VCC     LTspice Vcc   OK

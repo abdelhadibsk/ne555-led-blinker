@@ -1,6 +1,6 @@
 LTspice 26.2.1 for Windows
 Circuit: C:\Users\user\Desktop\PCB_Test\sim\blink.net
-Start Time: Thu Dec 31 19:01:13 2026
+Start Time: Thu Dec 31 19:08:45 2026
 solver = Normal
 Maximum thread count: 16
 tnom = 27
@@ -13,12 +13,12 @@ C:\Users\user\Desktop\PCB_Test\sim\blink.net
 C:\Users\user\AppData\Local\LTspice\lib\cmp\standard.dio
 C:\Users\user\AppData\Local\LTspice\lib\sub\NE555.sub
 
-t8=8.01617124956 FROM 1.32452824487 TO 9.34069949443
-freq: 8/T8=0.997982671645
-t_high=0.544110037616 FROM 1.32452824487 TO 1.86863828248
-t_low=0.457911371146 FROM 1.86863828248 TO 2.32654965363
+t8=8.01050298869 FROM 1.31529986201 TO 9.3258028507
+freq: 8/T8=0.998688847791
+t_high=0.529923439096 FROM 1.31529986201 TO 1.8452233011
+t_low=0.471389434563 FROM 1.8452233011 TO 2.31661273567
 i_led_max: MAX(I(D1))=0.00664053717628 FROM 3 TO 11
 vt_min: MIN(V(TIMING))=1.66566741467 FROM 3 TO 11
 vt_max: MAX(V(TIMING))=3.33433270454 FROM 3 TO 11
 
-Total elapsed time: 0.175 seconds.
+Total elapsed time: 0.188 seconds.

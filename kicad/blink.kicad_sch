@@ -1617,7 +1617,7 @@
 		)
 		(uuid "7cf4f434-5e9e-5384-86cc-66db54a4399d")
 	)
-	(text "OSCILLATEUR ASTABLE\ntH = 0,693 (R1+R2) C1 = 0,543 s\ntL = 0,693 R2 C1 = 0,457 s\nf = 1,44 / ((R1+2 R2) C1) = 1,00 Hz"
+	(text "OSCILLATEUR ASTABLE\ntH = 0,693 (R1+R2) C1 = 0,528 s\ntL = 0,693 R2 C1 = 0,471 s\nf = 1,44 / ((R1+2 R2) C1) = 1,00 Hz"
 		(exclude_from_sim no)
 		(at 86.36 52.07 0)
 		(effects
@@ -2408,7 +2408,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2uF"
+		(property "Value" "1uF"
 			(at 104.14 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2419,7 +2419,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W7.2mm_P5.00mm_FKS2_FKP2_MKS2_MKP2"
+		(property "Footprint" "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm"
 			(at 101.6 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2430,7 +2430,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.wima.de/wp-content/uploads/media/e_WIMA_MKS_2.pdf"
+		(property "Datasheet" "https://content.kemet.com/datasheets/KEM_F3101_R82.pdf"
 			(at 101.6 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2452,7 +2452,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "WIMA"
+		(property "Manufacturer" "KEMET"
 			(at 101.6 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2463,7 +2463,7 @@
 				)
 			)
 		)
-		(property "MPN" "MKS2C042201K00JSSD"
+		(property "MPN" "R82DC4100DQ60J"
 			(at 101.6 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -2511,7 +2511,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "56k"
+		(property "Value" "82k"
 			(at 104.14 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2566,7 +2566,7 @@
 				)
 			)
 		)
-		(property "MPN" "MBB02070C5602FCT00"
+		(property "MPN" "MBB02070C8202FCT00"
 			(at 101.6 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -3144,7 +3144,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "300k"
+		(property "Value" "680k"
 			(at 104.14 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3199,7 +3199,7 @@
 				)
 			)
 		)
-		(property "MPN" "MBB02070C3003FCT00"
+		(property "MPN" "MBB02070C6803FCT00"
 			(at 101.6 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4172,7 +4172,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10nF"
+		(property "Value" "100nF"
 			(at 118.11 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4227,7 +4227,7 @@
 				)
 			)
 		)
-		(property "MPN" "K103K15X7RF53H5"
+		(property "MPN" "K104K15X7RF53H5"
 			(at 120.65 67.31 0)
 			(hide yes)
 			(show_name no)

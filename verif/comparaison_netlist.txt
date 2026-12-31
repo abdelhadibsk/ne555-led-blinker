@@ -26,14 +26,14 @@ U1.6    TIMING    TIMING    TIMING    OK
 U1.7    DISCH     DISCH     DISCH     OK
 U1.8    VCC       VCC       VCC       OK
 valeurs :
-  C1   2.2e-06    2.2e-06    OK
-  C2   1e-08      1e-08      OK
+  C1   1e-06      1e-06      OK
+  C2   1e-07      1e-07      OK
   C3   1e-07      1e-07      OK
   C4   0.0001     0.0001     OK
   D1   WP7113ID   WP7113ID   OK
   J1   bornier <-> source 5 V VJ1
-  R1   56000.0    56000.0    OK
-  R2   300000.0   300000.0   OK
+  R1   82000.0    82000.0    OK
+  R2   680000.0   680000.0   OK
   R3   470.0      470.0      OK
   U1   NE555      NE555      OK
 26 broches comparees, 0 ecart(s)

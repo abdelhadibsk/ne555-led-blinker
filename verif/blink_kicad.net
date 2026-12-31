@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\Users\\user\\Desktop\\PCB_Test\\kicad\\blink.kicad_sch")
-		(date "2026-12-31T19:06:49")
+		(date "2026-12-31T19:08:51")
 		(tool "Eeschema 11.0.0-rc1")
 		(sheet
 			(number "1")
@@ -56,19 +56,19 @@
 	(components
 		(comp
 			(ref "C1")
-			(value "2.2uF")
-			(footprint "Capacitor_THT:C_Rect_L7.2mm_W7.2mm_P5.00mm_FKS2_FKP2_MKS2_MKP2")
-			(datasheet "https://www.wima.de/wp-content/uploads/media/e_WIMA_MKS_2.pdf")
+			(value "1uF")
+			(footprint "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm")
+			(datasheet "https://content.kemet.com/datasheets/KEM_F3101_R82.pdf")
 			(description "Film PET 63 V 5 %, pas 5 mm (temporisation)")
 			(fields
 				(field
-					(name "Manufacturer") "WIMA")
+					(name "Manufacturer") "KEMET")
 				(field
-					(name "MPN") "MKS2C042201K00JSSD")
+					(name "MPN") "R82DC4100DQ60J")
 				(field
-					(name "Footprint") "Capacitor_THT:C_Rect_L7.2mm_W7.2mm_P5.00mm_FKS2_FKP2_MKS2_MKP2")
+					(name "Footprint") "Capacitor_THT:C_Rect_L7.2mm_W5.0mm_P5.00mm")
 				(field
-					(name "Datasheet") "https://www.wima.de/wp-content/uploads/media/e_WIMA_MKS_2.pdf")
+					(name "Datasheet") "https://content.kemet.com/datasheets/KEM_F3101_R82.pdf")
 				(field
 					(name "Description") "Film PET 63 V 5 %, pas 5 mm (temporisation)")
 			)
@@ -79,11 +79,11 @@
 			)
 			(property
 				(name "Manufacturer")
-				(value "WIMA")
+				(value "KEMET")
 			)
 			(property
 				(name "MPN")
-				(value "MKS2C042201K00JSSD")
+				(value "R82DC4100DQ60J")
 			)
 			(property
 				(name "Sheetname")
@@ -122,7 +122,7 @@
 		)
 		(comp
 			(ref "C2")
-			(value "10nF")
+			(value "100nF")
 			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
 			(datasheet "https://www.vishay.com/docs/45171/kseries.pdf")
 			(description "Ceramique X7R 50 V 10 %, pas 5 mm")
@@ -130,7 +130,7 @@
 				(field
 					(name "Manufacturer") "Vishay BCcomponents")
 				(field
-					(name "MPN") "K103K15X7RF53H5")
+					(name "MPN") "K104K15X7RF53H5")
 				(field
 					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
 				(field
@@ -149,7 +149,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "K103K15X7RF53H5")
+				(value "K104K15X7RF53H5")
 			)
 			(property
 				(name "Sheetname")
@@ -652,7 +652,7 @@
 		)
 		(comp
 			(ref "R1")
-			(value "56k")
+			(value "82k")
 			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
 			(datasheet "https://www.vishay.com/docs/28766/mbxsma.pdf")
 			(description "Resistance couche metal 1 %, 0207")
@@ -660,7 +660,7 @@
 				(field
 					(name "Manufacturer") "Vishay Beyschlag")
 				(field
-					(name "MPN") "MBB02070C5602FCT00")
+					(name "MPN") "MBB02070C8202FCT00")
 				(field
 					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
 				(field
@@ -679,7 +679,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "MBB02070C5602FCT00")
+				(value "MBB02070C8202FCT00")
 			)
 			(property
 				(name "Sheetname")
@@ -718,7 +718,7 @@
 		)
 		(comp
 			(ref "R2")
-			(value "300k")
+			(value "680k")
 			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
 			(datasheet "https://www.vishay.com/docs/28766/mbxsma.pdf")
 			(description "Resistance couche metal 1 %, 0207")
@@ -726,7 +726,7 @@
 				(field
 					(name "Manufacturer") "Vishay Beyschlag")
 				(field
-					(name "MPN") "MBB02070C3003FCT00")
+					(name "MPN") "MBB02070C6803FCT00")
 				(field
 					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
 				(field
@@ -745,7 +745,7 @@
 			)
 			(property
 				(name "MPN")
-				(value "MBB02070C3003FCT00")
+				(value "MBB02070C6803FCT00")
 			)
 			(property
 				(name "Sheetname")

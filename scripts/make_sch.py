@@ -85,7 +85,7 @@ wire((152.4,83.82),(152.4,88.9),(137.16,88.9)); label("OUT", 140.97, 88.9)
 for i in range(4): place(f"H{i+1}", 154.94 + 12.7*i, 104.14, rpos=(3.81, -1.27), vpos=(3.81, 1.27))
 
 text("ALIMENTATION 5 V DC (4,5 a 5,5 V)\nPas de protection contre l'inversion : respecter + et -", 40.64, 99.06)
-text("OSCILLATEUR ASTABLE\ntH = 0,693 (R1+R2) C1 = 0,543 s\ntL = 0,693 R2 C1 = 0,457 s\nf = 1,44 / ((R1+2 R2) C1) = 1,00 Hz", 86.36, 52.07)
+text("OSCILLATEUR ASTABLE\ntH = 0,693 (R1+R2) C1 = 0,528 s\ntL = 0,693 R2 C1 = 0,471 s\nf = 1,44 / ((R1+2 R2) C1) = 1,00 Hz", 86.36, 52.07)
 text("LED allumee quand OUT est a l'etat bas (tL)\nI = (5 - 1,9 - 0,1) / 470 = 6,4 mA", 142.24, 50.8)
 text("Fixations M3", 154.94, 96.52)
 

@@ -39,9 +39,11 @@ def sub(*pairs, add="", step="1m"):
         t, n = re.subn(a, b, t, flags=re.M)
         assert n == 1, (a, n)
     return t.replace(".backanno", add + "\n.backanno")
-R = lambda k: [(r"^(R1 .*) 56k$", rf"\1 {56*k}k"), (r"^(R2 .*) 300k$", rf"\1 {300*k}k")]
-C = lambda k: [(r"^(C1 .*) 2\.2\S+$", rf"\1 {2.2*k}u")]
+R = lambda k: [(r"^(R1 .*) 82k$", rf"\1 {82*k}k"), (r"^(R2 .*) 680k$", rf"\1 {680*k}k")]
+C = lambda k: [(r"^(C1 .*) 1\S+$", rf"\1 {k}u")]
 V = lambda v: [(r"PWL\(0 0 10m 5\)", f"PWL(0 0 10m {v})")]
+# entree PNP de TRIG : le courant sort de la broche quand V(TRIG) passe sous CONT/2
+BT = "BTRIG 0 TIMING I=2u/(1+exp((V(TIMING)-V(CTRL)/2)/0.052))"
 cases = {
  "pas de temps divise par 5 (convergence)": sub(step="0.2m"),
  "C1 +5 %, R1/R2 +1 %": sub(*R(1.01), *C(1.05)),
@@ -50,6 +52,8 @@ cases = {
  "VCC = 5,5 V": sub(*V(5.5)),
  "courant THRES typique 30 nA": sub(add="IBIAS TIMING 0 30n"),
  "courant THRES max 250 nA": sub(add="IBIAS TIMING 0 250n"),
+ "courant TRIG max 2 uA": sub(add=BT),
+ "cumul defavorable : C1 +5 %, R +1 %, THRES 250 nA, TRIG 2 uA": sub(*R(1.01), *C(1.05), add="IBIAS TIMING 0 250n\n"+BT),
  "CONT au min datasheet 2,6 V": sub(add="VCONT CTRL 0 2.6"),
  "CONT au max datasheet 4,0 V": sub(add="VCONT CTRL 0 4.0"),
 }
