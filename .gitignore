@@ -1,0 +1,10 @@
+# sorties volumineuses de LTspice
+sim/*.raw
+sim/*.db
+# fichiers locaux de KiCad
+*.kicad_prl
+fp-info-cache
+*-backups/
+~*.lck
+_autosave-*
+__pycache__/
