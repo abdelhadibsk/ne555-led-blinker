@@ -2622,7 +2622,7 @@
 			(at 127.23 113)
 			(size 2)
 			(layer "F.Fab")
-			(uuid "7033d6fc-c720-46b0-bec1-4b0619b221d1")
+			(uuid "a712f5f8-2950-4410-96b7-cb497549213b")
 		)
 		(pad "1" thru_hole rect
 			(at 0 0 180)
@@ -4278,7 +4278,7 @@
 			(at -126.19 -92.19)
 			(size 1.27)
 			(layer "F.Fab")
-			(uuid "d570c67d-a8b7-4fab-bea6-3ff2be71df87")
+			(uuid "6c3eef6a-0835-4760-8e59-7ad393767594")
 		)
 		(pad "1" thru_hole roundrect
 			(at 0 0)

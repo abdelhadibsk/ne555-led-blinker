@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\Users\\user\\Desktop\\PCB_Test\\kicad\\blink.kicad_sch")
-		(date "2026-12-31T19:08:51")
+		(date "2026-12-31T19:11:03")
 		(tool "Eeschema 11.0.0-rc1")
 		(sheet
 			(number "1")

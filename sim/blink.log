@@ -1,6 +1,6 @@
 LTspice 26.2.1 for Windows
 Circuit: C:\Users\user\Desktop\PCB_Test\sim\blink.net
-Start Time: Thu Dec 31 19:08:45 2026
+Start Time: Thu Dec 31 19:10:58 2026
 solver = Normal
 Maximum thread count: 16
 tnom = 27
@@ -21,4 +21,4 @@ i_led_max: MAX(I(D1))=0.00664053717628 FROM 3 TO 11
 vt_min: MIN(V(TIMING))=1.66566741467 FROM 3 TO 11
 vt_max: MAX(V(TIMING))=3.33433270454 FROM 3 TO 11
 
-Total elapsed time: 0.188 seconds.
+Total elapsed time: 0.183 seconds.
