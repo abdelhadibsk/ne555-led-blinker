@@ -1,0 +1,27 @@
+{
+ "critere_Hz": [
+  0.9,
+  1.1
+ ],
+ "nominal": {
+  "t8": 8.01617124956,
+  "freq": 0.997982671645,
+  "t_high": 0.544110037616,
+  "t_low": 0.457911371146,
+  "i_led_max": 0.00664053717628,
+  "vt_min": 1.66566741467,
+  "vt_max": 3.33433270454
+ },
+ "ok": true,
+ "tolerances_Hz": {
+  "pas de temps divise par 5 (convergence)": 0.997982560268,
+  "C1 +5 %, R1/R2 +1 %": 0.941047850487,
+  "C1 -5 %, R1/R2 -1 %": 1.06112074888,
+  "VCC = 4,5 V": 0.997838980013,
+  "VCC = 5,5 V": 0.998100243788,
+  "courant THRES typique 30 nA": 0.997231978048,
+  "courant THRES max 250 nA": 0.990580560365,
+  "CONT au min datasheet 2,6 V": 1.25333439839,
+  "CONT au max datasheet 4,0 V": 0.757169509529
+ }
+}
