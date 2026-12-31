@@ -1,0 +1,39 @@
+broche  KiCad     LTspice   
+C1.1    TIMING    TIMING    OK
+C1.2    0         0         OK
+C2.1    CTRL      CTRL      OK
+C2.2    0         0         OK
+C3.1    VCC       VCC       OK
+C3.2    0         0         OK
+C4.1    VCC       VCC       OK
+C4.2    0         0         OK
+D1.1    OUT       OUT       OK
+D1.2    LED_A     LED_A     OK
+J1.1    VCC       VCC       OK
+J1.2    0         0         OK
+R1.1    VCC       VCC       OK
+R1.2    DISCH     DISCH     OK
+R2.1    DISCH     DISCH     OK
+R2.2    TIMING    TIMING    OK
+R3.1    VCC       VCC       OK
+R3.2    LED_A     LED_A     OK
+U1.1    0         0         OK
+U1.2    TIMING    TIMING    OK
+U1.3    OUT       OUT       OK
+U1.4    VCC       VCC       OK
+U1.5    CTRL      CTRL      OK
+U1.6    TIMING    TIMING    OK
+U1.7    DISCH     DISCH     OK
+U1.8    VCC       VCC       OK
+valeurs :
+  C1   2.2e-06    2.2e-06    OK
+  C2   1e-08      1e-08      OK
+  C3   1e-07      1e-07      OK
+  C4   0.0001     0.0001     OK
+  D1   WP7113ID   WP7113ID   OK
+  J1   bornier <-> source 5 V VJ1
+  R1   56000.0    56000.0    OK
+  R2   300000.0   300000.0   OK
+  R3   470.0      470.0      OK
+  U1   NE555      NE555      OK
+26 broches comparees, 0 ecart(s)
