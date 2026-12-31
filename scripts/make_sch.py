@@ -31,7 +31,7 @@ def place(ref, x, y, rot=0, mirror=None, rpos=(2.54, -1.27), vpos=(2.54, 1.27), 
     s = ["symbol", ["lib_id", Q(lid)], ["at", x, y, rot]]
     if mirror: s.append(["mirror", mirror])
     hole = ref[0] == "H"
-    s += [["unit", 1], ["exclude_from_sim", "yes" if hole else "no"], ["in_bom", "no" if hole else "yes"],
+    s += [["unit", 1], ["exclude_from_sim", "no"], ["in_bom", "no" if hole else "yes"],
           ["on_board", "yes"], ["dnp", "no"], ["uuid", Q(uid("sym", ref))],
           prop("Reference", ref, x+rpos[0], y+rpos[1], ta, just=just), prop("Value", val, x+vpos[0], y+vpos[1], ta, just=just),
           prop("Footprint", fp, x, y, hide=True), prop("Datasheet", ds, x, y, hide=True), prop("Description", desc, x, y, hide=True)]

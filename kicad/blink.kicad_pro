@@ -25,7 +25,9 @@
         "footprint_type_mismatch": "warning",
         "missing_courtyard": "warning",
         "npth_inside_courtyard": "warning",
-        "pth_inside_courtyard": "warning"
+        "pth_inside_courtyard": "warning",
+        "track_not_centered_on_via": "warning",
+        "tuning_profile_track_geometries": "warning"
       }
     }
   },

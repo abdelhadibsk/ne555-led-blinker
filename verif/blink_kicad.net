@@ -2,7 +2,7 @@
 	(version "E")
 	(design
 		(source "C:\\Users\\user\\Desktop\\PCB_Test\\kicad\\blink.kicad_sch")
-		(date "2026-12-31T19:05:35")
+		(date "2026-12-31T19:06:49")
 		(tool "Eeschema 11.0.0-rc1")
 		(sheet
 			(number "1")
@@ -415,9 +415,6 @@
 				(name "exclude_from_bom")
 			)
 			(property
-				(name "exclude_from_sim")
-			)
-			(property
 				(name "ki_keywords")
 				(value "mounting hole")
 			)
@@ -466,9 +463,6 @@
 			)
 			(property
 				(name "exclude_from_bom")
-			)
-			(property
-				(name "exclude_from_sim")
 			)
 			(property
 				(name "ki_keywords")
@@ -521,9 +515,6 @@
 				(name "exclude_from_bom")
 			)
 			(property
-				(name "exclude_from_sim")
-			)
-			(property
 				(name "ki_keywords")
 				(value "mounting hole")
 			)
@@ -572,9 +563,6 @@
 			)
 			(property
 				(name "exclude_from_bom")
-			)
-			(property
-				(name "exclude_from_sim")
 			)
 			(property
 				(name "ki_keywords")
